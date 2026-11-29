@@ -1,0 +1,7 @@
+agno
+streamlit
+oppenai
+groq
+ddgs
+dotenv
+youtube-transcript-api
