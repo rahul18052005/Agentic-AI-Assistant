@@ -54,8 +54,10 @@ Add your required API keys to the `.env` file.
 
 **5. Run the application**
 ```bash
-python 
+python filename.py
 ```
 
-## 🎯 Goal
-Build a practical Agentic AI system that combines specialized agents, memory, and intelligent task orchestration to solve real-world problems.
+## 👨‍💻 Author
+Rahul Hor
+Computer Science Engineering Student
+AI/ML & Generative AI Enthusiast
